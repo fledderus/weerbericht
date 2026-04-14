@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weer & Tijd</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <section class="klok-sectie">
+      <div id="tijd" class="tijd">--:--:--</div>
+      <div id="datum" class="datum"></div>
+    </section>
+
+    <section class="weer-sectie">
+      <div id="locatie" class="locatie">Locatie ophalen...</div>
+      <div id="weer-kaart" class="weer-kaart verborgen">
+        <div class="weer-hoofd">
+          <span id="weer-emoji" class="weer-emoji"></span>
+          <span id="weer-omschrijving" class="weer-omschrijving"></span>
+        </div>
+        <div class="weer-details">
+          <div class="detail">
+            <span class="label">Temperatuur</span>
+            <span id="temp" class="waarde"></span>
+          </div>
+          <div class="detail">
+            <span class="label">Gevoelstemperatuur</span>
+            <span id="gevoels-temp" class="waarde"></span>
+          </div>
+          <div class="detail">
+            <span class="label">Neerslag</span>
+            <span id="neerslag" class="waarde"></span>
+          </div>
+          <div class="detail">
+            <span class="label">Wind</span>
+            <span id="wind" class="waarde"></span>
+          </div>
+          <div class="detail">
+            <span class="label">Vochtigheid</span>
+            <span id="vochtigheid" class="waarde"></span>
+          </div>
+        </div>
+      </div>
+      <div id="fout" class="fout verborgen"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
